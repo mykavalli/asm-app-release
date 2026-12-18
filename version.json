@@ -3,14 +3,14 @@
   "platforms": {
     "android": {
       "has_update": true,
-      "version_name": "1.1.10",
-      "build_number": 40,
-      "file_name": "asm-checkin-auto-1.1.10-build40.apk",
-      "file_size": 65293004,
-      "sha256": "5ff9f4a3d8bbadb428979de15e85daa0db6992782dd1af09c448573052b05fcc",
-      "download_url": "https://github.com/mykavalli/asm-app-release/releases/download/asm-checkin-auto-v1.1.10-build40/asm-checkin-auto-1.1.10-build40.apk",
-      "release_notes": "Bản phát hành v1.1.10 (build 40): Bổ sung cấu hình chọn Nhà máy / Chi nhánh trong Cài đặt (ADF, ABC, DOF, EPF, MP3), hiển thị mã nhà máy trên AppBar và sửa lỗi từ chối quét trả thẻ.",
-      "uploaded_at": "2026-09-17T01:55:00+00:00"
+      "version_name": "1.1.12",
+      "build_number": 42,
+      "file_name": "asm-checkin-auto-1.1.12-build42.apk",
+      "file_size": 65309388,
+      "sha256": "363ef63a7e836464a468db277371199613ccfd541500422f62c7355e0dc47f71",
+      "download_url": "https://github.com/mykavalli/asm-app-release/releases/download/asm-checkin-auto-v1.1.12-build42/asm-checkin-auto-1.1.12-build42.apk",
+      "release_notes": "Bản 1.1.12 (build 42): gọi webhook server local để server tự kéo đăng ký từ cloud, hàng đợi SQLite tự retry khi local không phản hồi, sửa lỗi in decal khi chưa đồng bộ local và hỗ trợ server local tự sync check-in. Lưu ý: bản này dùng chữ ký mới, máy đang ở build 40 cần gỡ app cài lại 1 lần.",
+      "uploaded_at": "2026-12-18T06:48:18+00:00"
     },
     "windows": {
       "has_update": false
