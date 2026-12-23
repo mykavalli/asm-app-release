@@ -3,14 +3,14 @@
   "platforms": {
     "windows": {
       "has_update": true,
-      "version_name": "1.0.5",
-      "build_number": 6,
-      "file_name": "ASM-POS-Kiosk-1.0.5-Setup.exe",
-      "file_size": 133508343,
-      "sha256": "9a9d5edc1a93e1a33c038d93beb7ce7b7a484d06e1f98c117e20af42e3d5ade5",
-      "download_url": "https://github.com/mykavalli/asm-app-release/releases/download/asm-pos-kiosk-v1.0.5-build6/ASM-POS-Kiosk-1.0.5-Setup.exe",
-      "release_notes": "Bản 1.0.5 (build 6): Thêm nút Hiện/Ẩn mật khẩu trên trang đăng nhập. Sửa triệt để cập nhật từ xa: script cài đặt chạy qua WMI Win32_Process.Create (không bị job Electron kill khi app thoát), chờ PID cũ thoát, chạy installer silent, ghi log update-install.log, kiểm tra marker và tự mở lại app; hộp thoại hiển thị thanh tiến trình thật (Đang tải x% MB/MB → kiểm tra SHA-256 → Đang cài đặt → Đang khởi động lại), khóa nút khi đang cập nhật, lỗi có nút Thử lại. Lưu ý: v1.0.3/v1.0.4 dùng updater cũ cần cập nhật một lần bằng runner/installer để lên v1.0.5; từ v1.0.5 auto-update hoạt động bình thường. Kiểm thử: 73 unit + 3.533 kịch bản mass (75.824 kiểm tra) + 38/38 E2E + 59/59 bảo mật.",
-      "uploaded_at": "2026-12-23T15:19:18+00:00"
+      "version_name": "1.0.6",
+      "build_number": 7,
+      "file_name": "ASM-POS-Kiosk-1.0.6-Setup.exe",
+      "file_size": 133508503,
+      "sha256": "f49ac5ffe98e59dba243f56f4becde71bbb62522b444a47271912c9bd6be4db2",
+      "download_url": "https://github.com/mykavalli/asm-app-release/releases/download/asm-pos-kiosk-v1.0.6-build7/ASM-POS-Kiosk-1.0.6-Setup.exe",
+      "release_notes": "Bản 1.0.6 (build 7): Đổi placeholder trang đăng nhập thành 'Tài khoản' và 'Mật khẩu' (gọn, không còn 'VD: phulm'). Không thay đổi nghiệp vụ; bản này dùng để test luồng tự cập nhật mới từ v1.0.5+6 lên v1.0.6+7: hiển thị thanh tiến trình tải/kiểm tra SHA-256/cài đặt/khởi động lại, app tự đóng rồi tự mở lại.",
+      "uploaded_at": "2026-12-23T15:36:24+00:00"
     }
   }
 }
