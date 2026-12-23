@@ -3,14 +3,14 @@
   "platforms": {
     "windows": {
       "has_update": true,
-      "version_name": "1.0.1",
-      "build_number": 2,
-      "file_name": "ASM-POS-Kiosk-1.0.1-Setup.exe",
-      "file_size": 133493805,
-      "sha256": "a7ad360cfd3ecd469b95746889ec93b9a4d8be6791929f4b2166f8634276b60b",
-      "download_url": "https://github.com/mykavalli/asm-app-release/releases/download/asm-pos-kiosk-v1.0.1-build2/ASM-POS-Kiosk-1.0.1-Setup.exe",
-      "release_notes": "Bản 1.0.1 (build 2): Tăng cường bảo mật (sandbox renderer, CSP nghiêm ngặt, giao diện qua app://bundle, Electron fuses, kiểm tra sender/validate IPC, updater HTTPS + bắt buộc SHA256 + kích thước + streaming + chỉ .exe, chặn prototype pollution). Sửa 17 lỗi/rủi ro (sync bị kẹt sau lỗi mật khẩu, hoàn quỹ sai khi hóa đơn KiotViet đã tạo, mất hóa đơn khi ghi DB lỗi, thiếu Id hóa đơn, nuốt lỗi bảng thuế, làm tròn tồn lô FEFO, validate số lượng...). Bổ sung 58 unit test, 4.033 kịch bản mass test (81.141 kiểm tra), 23 E2E, 49 kiểm tra bảo mật, benchmark & tài liệu ISO 25010/9001/27001.",
-      "uploaded_at": "2026-12-22T17:13:54+00:00"
+      "version_name": "1.0.2",
+      "build_number": 3,
+      "file_name": "ASM-POS-Kiosk-1.0.2-Setup.exe",
+      "file_size": 133496126,
+      "sha256": "8a24cabef1d1319445441b3f4fe31b66199e5a1449a4281353270a218c01544b",
+      "download_url": "https://github.com/mykavalli/asm-app-release/releases/download/asm-pos-kiosk-v1.0.2-build3/ASM-POS-Kiosk-1.0.2-Setup.exe",
+      "release_notes": "Bản 1.0.2 (build 3): Chỉ gửi 'Lên đơn' Order Draft sang KiotViet (không thanh toán/không xuất hóa đơn/không trừ điểm — phần còn lại do KiotViet/MISA xử lý). Chọn quỹ thanh toán động từ asm-internal-api (mặc định Quỹ mua hàng Showroom; sẵn sàng Quỹ mua hàng Thực phẩm trong tương lai). Bấm Lên đơn đồng thời trừ quỹ qua POST /wallet/pos/deduct (kèm fund_code), tạo đơn KiotViet lỗi tự hoàn quỹ POST /wallet/pos/refund. Lên đơn chỉ tăng Reserved, không giảm OnHand. In phiếu lên đơn 80/58mm & A4/A5. Đã kiểm thử 60 unit + 4.033 kịch bản mass (83.206 kiểm tra) + 25 E2E + 52 bảo mật; test thật đơn DH000015 + trừ/hoàn quỹ đã dọn sạch.",
+      "uploaded_at": "2026-12-23T07:44:54+00:00"
     }
   }
 }
