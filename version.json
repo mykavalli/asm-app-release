@@ -3,14 +3,14 @@
   "platforms": {
     "windows": {
       "has_update": true,
-      "version_name": "1.0.3",
-      "build_number": 4,
-      "file_name": "ASM-POS-Kiosk-1.0.3-Setup.exe",
-      "file_size": 133498454,
-      "sha256": "aaede544138bbf952b58472e3ee93424b55590b633002d033eebb78302ea95b3",
-      "download_url": "https://github.com/mykavalli/asm-app-release/releases/download/asm-pos-kiosk-v1.0.3-build4/ASM-POS-Kiosk-1.0.3-Setup.exe",
-      "release_notes": "Bản 1.0.3 (build 4): Đăng nhập bằng tài khoản nhân viên KiotViet (phiên chỉ giữ trong RAM, không lưu mật khẩu ra đĩa; SoldById là user đang đăng nhập). Khóa tab Cài đặt bằng mật khẩu (mặc định Admin1999@). Badge quỹ thanh toán lớn hiển thị số dư + dấu ✓ active. Trừ quỹ một phần: quỹ ít hơn đơn vẫn Lên đơn — trừ tối đa số dư, phần còn lại KiotViet xử lý; tạo Order lỗi hoàn đúng phần đã trừ. Sao lưu đơn hàng lên ASM Cloud (pos_orders, /pos-orders/sync) và xem lại trong tab Đơn hàng > Đơn ASM Cloud. Nút Copy cạnh mã đơn KiotViet. Đã bỏ hoàn toàn in bill/phiếu. Kiểm thử: 65 unit + 3.533 kịch bản mass (75.824 kiểm tra) + 35/35 E2E + 55/55 bảo mật; backend Jest 15/15 + OpenAPI 86 paths; test thật trừ quỹ 277.000đ/400.000đ + Order DH000019 + cloud sync đã hoàn quỹ/hủy đơn/xóa dữ liệu test.",
-      "uploaded_at": "2026-12-23T09:31:59+00:00"
+      "version_name": "1.0.4",
+      "build_number": 5,
+      "file_name": "ASM-POS-Kiosk-1.0.4-Setup.exe",
+      "file_size": 133505298,
+      "sha256": "1965694e241a39cafd4e4a941b0e7339cf20b6ff0b68a10ace0f97e979c4dcdc",
+      "download_url": "https://github.com/mykavalli/asm-app-release/releases/download/asm-pos-kiosk-v1.0.4-build5/ASM-POS-Kiosk-1.0.4-Setup.exe",
+      "release_notes": "Bản 1.0.4 (build 5): Trừ quỹ một phần rõ ràng — ví dụ quỹ 98.000đ với đơn 300.000đ sẽ trừ đủ 98.000đ vào quỹ ASM và gửi nguyên đơn 300.000đ sang KiotViet (không giảm đơn còn 202.000đ); phần còn lại KiotViet thu khi thanh toán. Cửa sổ app tự động full width (maximize). Giám sát hợp đồng API KiotViet & asm-internal: tự kiểm tra response + probe định kỳ, gửi mail cảnh báo tới mydc@danonfoods.com khi API thay đổi; nếu không gửi được mail app hiện banner đỏ lớn kèm chi tiết và nút Kiểm tra lại API. Cập nhật có hộp thoại xác nhận (Cập nhật ngay/Để sau), hiển thị trạng thái đang tải/cài, app tự đóng rồi tự mở lại bản mới. Kiểm thử: 72 unit + 3.533 kịch bản mass (75.824 kiểm tra) + 37/37 E2E + 58/58 bảo mật; backend Jest 20/20 + OpenAPI 88 paths; SMTP live đã gửi mail thật tới mydc@danonfoods.com.",
+      "uploaded_at": "2026-12-23T14:31:45+00:00"
     }
   }
 }
