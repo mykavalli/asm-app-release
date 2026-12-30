@@ -9,7 +9,7 @@
       "file_size": 133511679,
       "sha256": "32561e49e7762d78f69539c2a15b9637ae756a02b14bf36aad6cc431c6f68b51",
       "download_url": "https://github.com/mykavalli/asm-app-release/releases/download/asm-pos-kiosk-v1.0.9-build10/ASM-POS-Kiosk-1.0.9-Setup.exe",
-      "release_notes": "B?n 1.0.9 (build 10): T??ng th?ch backend NestJS m?i (showroom_balance/foods_balance, wallet_type showroom/foods), h? tr? Qu? mua th?c ph?m (ch?n qu? n?o tr?/ho?n ??ng fund_code qu? ??), c?p nh?t validator h?p ??ng API v? test fixtures. Gi? nguy?n lu?ng b?n h?ng/L?n ??n v? c?c t?nh n?ng v1.0.8.",
+      "release_notes": "Bản 1.0.9 (build 10): Tương thích backend NestJS mới (showroom_balance/foods_balance, wallet_type showroom/foods), hỗ trợ Quỹ mua thực phẩm (chọn quỹ nào trừ/hoàn đúng fund_code quỹ đó), cập nhật validator hợp đồng API và test fixtures. Giữ nguyên luồng bán hàng/Lên đơn và các tính năng v1.0.8.",
       "uploaded_at": "2026-12-30T04:15:00+00:00"
     }
   }
