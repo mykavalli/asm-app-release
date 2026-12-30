@@ -3,14 +3,14 @@
   "platforms": {
     "windows": {
       "has_update": true,
-      "version_name": "1.0.8",
-      "build_number": 9,
-      "file_name": "ASM-POS-Kiosk-1.0.8-Setup.exe",
-      "file_size": 133511595,
-      "sha256": "401aa4f7e438ee75fc2a1ec7bddbca3161659bfd1591b6d268fbe640ac7ae43f",
-      "download_url": "https://github.com/mykavalli/asm-app-release/releases/download/asm-pos-kiosk-v1.0.8-build9/ASM-POS-Kiosk-1.0.8-Setup.exe",
-      "release_notes": "Bản 1.0.8 (build 9): Gộp badge quỹ gọn 1 hàng trên thẻ nhân viên (badge active có check xanh; bấm badge khác để chọn quỹ và trừ đúng quỹ đó). Thay hộp thoại xác nhận mặc định của Windows bằng modal xác nhận trong app, hỗ trợ bấm Enter để xác nhận, Esc để đóng. Không thay đổi logic nghiệp vụ.",
-      "uploaded_at": "2026-12-25T01:37:15+00:00"
+      "version_name": "1.0.9",
+      "build_number": 10,
+      "file_name": "ASM-POS-Kiosk-1.0.9-Setup.exe",
+      "file_size": 133511679,
+      "sha256": "32561e49e7762d78f69539c2a15b9637ae756a02b14bf36aad6cc431c6f68b51",
+      "download_url": "https://github.com/mykavalli/asm-app-release/releases/download/asm-pos-kiosk-v1.0.9-build10/ASM-POS-Kiosk-1.0.9-Setup.exe",
+      "release_notes": "B?n 1.0.9 (build 10): T??ng th?ch backend NestJS m?i (showroom_balance/foods_balance, wallet_type showroom/foods), h? tr? Qu? mua th?c ph?m (ch?n qu? n?o tr?/ho?n ??ng fund_code qu? ??), c?p nh?t validator h?p ??ng API v? test fixtures. Gi? nguy?n lu?ng b?n h?ng/L?n ??n v? c?c t?nh n?ng v1.0.8.",
+      "uploaded_at": "2026-12-30T04:15:00+00:00"
     }
   }
 }
