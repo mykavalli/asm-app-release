@@ -3,14 +3,14 @@
   "platforms": {
     "windows": {
       "has_update": true,
-      "version_name": "1.0.9",
-      "build_number": 10,
-      "file_name": "ASM-POS-Kiosk-1.0.9-Setup.exe",
-      "file_size": 133511679,
-      "sha256": "32561e49e7762d78f69539c2a15b9637ae756a02b14bf36aad6cc431c6f68b51",
-      "download_url": "https://github.com/mykavalli/asm-app-release/releases/download/asm-pos-kiosk-v1.0.9-build10/ASM-POS-Kiosk-1.0.9-Setup.exe",
-      "release_notes": "Bản 1.0.9 (build 10): Tương thích backend NestJS mới (showroom_balance/foods_balance, wallet_type showroom/foods), hỗ trợ Quỹ mua thực phẩm (chọn quỹ nào trừ/hoàn đúng fund_code quỹ đó), cập nhật validator hợp đồng API và test fixtures. Giữ nguyên luồng bán hàng/Lên đơn và các tính năng v1.0.8.",
-      "uploaded_at": "2026-12-30T04:15:00+00:00"
+      "version_name": "1.0.10",
+      "build_number": 11,
+      "file_name": "ASM-POS-Kiosk-1.0.10-Setup.exe",
+      "file_size": 133511612,
+      "sha256": "ed365f65ae2a8b443fd727f8cd0778a9bc782da63ce1bad37aea0c465e8406d4",
+      "download_url": "https://github.com/mykavalli/asm-app-release/releases/download/asm-pos-kiosk-v1.0.10-build11/ASM-POS-Kiosk-1.0.10-Setup.exe",
+      "release_notes": "Bản 1.0.10 (build 11): Phím tắt thao tác nhanh: F1 hoặc nút Đổi NV quay lại ô nhập mã nhân viên; F2 focus ô tìm hàng hóa; F3 focus ô ghi chú; F4 tương đương bấm Lên đơn khi nút đã bật. Khi modal xác nhận mở, bấm F4 lần nữa để xác nhận, Esc để hủy quay lại màn hình lên đơn; vẫn giữ Enter để xác nhận. Không thay đổi logic nghiệp vụ.",
+      "uploaded_at": "2026-12-30T04:26:00+00:00"
     }
   }
 }
